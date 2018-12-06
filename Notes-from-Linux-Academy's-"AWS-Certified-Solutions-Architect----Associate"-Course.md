@@ -1,6 +1,4 @@
-# AWS Certified Solutions Architect -- Associate
-## Notes from the Linux Academy Course
-
+## Section 1: Getting Started
 ### Prerequisites:
 AWS recommends a year of AWS experience.
 LA recommends:
