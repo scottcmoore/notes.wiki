@@ -107,7 +107,7 @@ A region is a group of computing resources dedicated to, and located in, a certa
 There are 18 active regions and counting.
 
 When picking a region, try to pick one close to your users to reduce latency. However other considerations can affect your region choice:
-- Data sovereignty issues (esp Europe)
+- Data sovereignty issues (esp. Europe)
 - Not all features launch in every region at once
 - Pricing can vary per-region based on local costs
 
@@ -134,11 +134,11 @@ See Orion Papers appendix.
 Describes a system that continues to remain available in the case of a component or systems failure. This implies that you have eliminated single points of failure, and have some redundancy built in -- for example, you are deployed across multiple AZs.
 
 #### Fault Tolerance
-Fault tolerance is a special case of high availability. Typically in the case of a service failing (AZ fails, for example), users are redirected to remaining services. As a result of the load concetrating on those remaining services, users may experience a degradation of service (slow page loads etc.).
+Fault tolerance is a special case of high availability. Typically in the case of a service failing (AZ fails, for example), users are redirected to remaining services. As a result of the load concentrating on those remaining services, users may experience a degradation of service (slow page loads etc.).
 
 A fault-tolerant system wouldn't exhibit this degradation of service; this can be achieved by over-provisioning such that in the case of failure, the remaining services are still sufficient to handle the load.
 
-For example: with 2 AZs at 60%, 1 fails: you are now overtaxing your remaning AZ at 120%. 3 AZs in this case would be fault tolerant: the same load is 40% on 3, and when one fails, you are at 60% on 2. 
+For example: with 2 AZs at 60%, 1 fails: you are now overtaxing your remaining AZ at 120%. 3 AZs in this case would be fault tolerant: the same load is 40% on 3, and when one fails, you are at 60% on 2. 
 
 Fault tolerance usually involves extra cost -- is it justified?
 
@@ -157,7 +157,7 @@ Your system should be as cheap as possible while still meeting business goals. O
 Do you follow best practices from the well-architected framework? Do you implement security at every layer?
 
 
-### Shared Security Resonsibiilty Model & Attributes
+### Shared Security Responsibility Model & Attributes
 Defines who is responsible for implementing security layers.
 
 AWS is responsible for security **of** the cloud, for example:
@@ -170,7 +170,7 @@ You are responsible for security **in** the cloud
 - patching OS on VMs
 - app security, RBAC & auth, sec groups, access control lists
 - encrypting data in transit and at rest
-- granting & denying perms by least-priv
+- granting & denying perms according to principle of least privilege
 - intrusion detection & prevention, AV, antiMalware
 - AWS can't access in your instances, so they can't help you
 
