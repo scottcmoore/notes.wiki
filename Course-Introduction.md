@@ -27,8 +27,8 @@ Linux Academy's interactive course manual. Heavy on diagrams -- solutions archit
 - ~2 minutes per question, 1 minute recommended
 - 65 questions, 130 minutes, $150
 - Multiple-choice:
--- choose 1 answer of ?
--- choose 2 correct answers of 5
+  - choose 1 answer of ?
+  - choose 2 correct answers of 5
 
 #### Testing center
 - 2 forms of ID
