@@ -145,30 +145,30 @@ Token ops: max 36 hours.
 
 EC2's metadata service handles the STS calls needed to keep refreshing credentials.
 
-## Identity Federation
+### Identity Federation
 If you work for a large company with a lot of people, you probably already have a third-party identity broker like active directory. Why repeat permissions work that you've already done there?
 
 Instead use IAM roles to handle this. Remember to set a strong password policy.
 
-### Workflow Examples:
+#### Workflow Examples:
 
-##### On-premise ID broker
+###### On-premise ID broker
 
 Client logs into ID broker which checks its ID store. ID broker makes a call to STS to get credentials, using one of the methods above, and sends creds to client. Client can now access AWS resources. Probably requires writing some glue code.
 
-#### SAML
+##### SAML
 SAML: Security Assertion Markup Language, open standard of authentication and authorization data between two parties. AWS is SAML 2.0 compatible. In this example the SAML-compatible ID broker is Active Directory.
 
 User enters AD credentials on a webpage. Active Directory authenticates them and generates a SAML assertion to send to the client. The client posts the SAML assertion to AWS signin. AWS returns a response which redirects the client to the AWS console.
 
-#### Web Identity ("Log in with...")
+##### Web Identity ("Log in with...")
 Requires an Open ID Connect-compatible provider like Facebook, Google, etc. Mostly used in mobile or web applications.
 
 Generate a sign-in application on the OIDC provider's platform. Show user a "Sign in with..." button which redirects them to the platform, where they can log in and be authenticated. Once they are authenticated, make an STS call using AssumeRoleWithWebIdentity.
 
 AWS Cognito is a service that simplifies this process.
 
-## AWS Organizations
+### AWS Organizations
 Organizations act like sub-accounts within an organization. Allows you to have finer-grained control of spending allowed, access, etc.
 
 Service control policies: similar to IAM policies. But they override IAM policies, in order to do things like "don't let developers touch prod," etc.
