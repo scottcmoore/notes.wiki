@@ -1,6 +1,6 @@
-Taking this course
+These are my notes from 
 https://linuxacademy.com/amazon-web-services/training/course/name/aws-certified-solutions-architect-associate-level
-It seems like it's mostly a high-level overview, which I think is a good fit for me because my background is in companies that operate their own hardware. I'm trying to update my skills to match the reality that very few companies do this, so I'm starting with this course to make sure I know a little bit about a lot of AWS.
+So far it's mostly a high-level overview, which I think is a good fit for me because my background is in companies that operate their own hardware. I'm trying to update my skills to match the reality that very few companies do this, so I'm starting with this course to make sure I know a little bit about a lot of AWS.
 
 ## Section 1: Getting Started
 ### Prerequisites:
@@ -321,7 +321,6 @@ Token ops: max 36 hours.
 
 EC2's metadata service handles the STS calls needed to keep refreshing credentials.
 
-#TODO:
 ### Identity Federation
 If you work for a large company with a lot of people, you probably already have a third-party identity broker like active directory. Why repeat permissions work that you've already done there?
 
