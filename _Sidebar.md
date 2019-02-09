@@ -5,3 +5,5 @@
 - [Access Management](https://github.com/scottcmoore/notes/wiki/Access-Management)
 
 [Bash Cookbook](https://github.com/scottcmoore/notes/wiki/Bash-Cookbook)
+
+[Consumer-Centric API Design](https://github.com/scottcmoore/notes/wiki/Consumer-Centric-API-Design)
